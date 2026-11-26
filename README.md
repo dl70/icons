@@ -1,2 +1,2 @@
-# icons
+# Icons
 Raccolta icone per applicazioni
